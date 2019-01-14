@@ -1,3 +1,5 @@
+La javadoc du projet est disponible [ici](https://github.com/jderamaix/Projet_SUAPS_Android/tree/develop/javadoc)
+
 # Android
 Il s'agit d'un projet Android, il s'agit donc de la technologie principale. Elle a été développé pour fonctionner de l'API 21 (Lollipop 5.0) à l'API 26 (Oréo 8.0).
 
