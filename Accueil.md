@@ -10,3 +10,5 @@ Sur cette application il est donc possible de faire les choses suivante:
 * Ajout manuel d'un étudiant (Dans le cas où une personne n'aurait pas sa carte)
 * Suppression manuel d'un étudiant
 
+Cette application ne peut marcher sans le projet Projet SUAPS Symfony. La raison est dû au fait que l'application Android ne sauvegarde aucune information. Elle sert uniquement à interagir avec les données présentent sur le serveur symfony.
+
