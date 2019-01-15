@@ -4,7 +4,7 @@
 * [Configuration d'une séance](https://github.com/jderamaix/Projet_SUAPS_Android/wiki/Pr%C3%A9sentation-interface/_edit#configuration-dune-s%C3%A9ance)
 * [Séance en cours](https://github.com/jderamaix/Projet_SUAPS_Android/wiki/Pr%C3%A9sentation-interface/_edit#s%C3%A9ance-en-cours)
 * [Ajout manuel d'un utilisateur](https://github.com/jderamaix/Projet_SUAPS_Android/wiki/Pr%C3%A9sentation-interface/_edit#ajout-manuel-dun-utilisateur)
-* [Interface de badgeage](https://github.com/jderamaix/Projet_SUAPS_Android/wiki/Pr%C3%A9sentation-interface/_edit#interface-de-badgeage)
+* [Interface de badgeage](https://github.com/jderamaix/aProjet_SUAPS_Android/wiki/Présentation-interface#interface-de-badgeage)
 
 ## Interface principale
 [[images/images_interface/interface_vide.png | width=320px]] <br/>
